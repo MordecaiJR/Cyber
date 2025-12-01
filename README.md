@@ -61,6 +61,9 @@ john --show --format=raw-md5 senha
 # Se necessário, brute force incremental
 john --format=raw-md5 --incremental=ASCII senhateste1
 
+![john](https://github.com/user-attachments/assets/1905a187-1b9b-4a59-a7ca-9cae00384125)
+
+
 # Aprendizados:
 
 A importância de escolher o formato correto (raw-md5) para que o hash seja carregado.​
@@ -93,6 +96,13 @@ O Medusa, nesse contexto específico, mostrou-se mais adequado para outros proto
 
 Foi decidido complementar o estudo usando Hydra para ataques http-post-form, que permitem definir claramente o texto de falha/sucesso (por exemplo, "Login failed" na DVWA).​​
 
+
+![DVWA Failed](https://github.com/user-attachments/assets/dfcbf22d-982c-4ec6-9e8f-bfa4b31aba3d)
+
+
+![DVWA](https://github.com/user-attachments/assets/52f0b7b9-cae6-4a39-b547-bf323ace62a4)
+
+
 # 3. Enum4linux – Enumeração de SMB
 
 Objetivo
@@ -122,6 +132,9 @@ Enumeração de diversos usuários locais e de domínio (por exemplo, contas pad
 
 Confirmação de que permissões SMB pouco restritivas facilitam coleta de metadados sensíveis (nomes de contas, grupos e possíveis alvos para ataques de senha).
 
+![ENUM](https://github.com/user-attachments/assets/23c24e3b-2874-4069-b8d7-988cac01610c)
+
+
 # Principais aprendizados técnicos
 
 Diferença entre ataques de wordlist e brute force em cracking de senhas, e o impacto direto do tamanho e complexidade da senha no tempo de ataque.​
@@ -133,7 +146,7 @@ Valor da enumeração inicial (com enum4linux e ferramentas similares) para mape
 | Ferramenta      | Função principal           | Uso neste módulo                                     |
 | --------------- | -------------------------- | ---------------------------------------------------- |
 | John the Ripper | Cracking offline de senhas | Quebra de hash MD5 com wordlist e incremental        |
-| Medusa | HYDRA  | Força bruta em serviços    | Tentativa de brute force em login DVWA (HTTP)        |
+| Medusa e HYDRA  | Força bruta em serviços    | Tentativa de brute force em login DVWA (HTTP)        |
 | enum4linux      | Enumeração SMB             | Enumeração de usuários/grupos em host 192.168.56.101 |
 
 # Mitigações e Boas Práticas
