@@ -108,12 +108,12 @@ Foi decidido complementar o estudo usando Hydra para ataques http-post-form, que
 
 ### 3. Enum4linux – Enumeração de SMB
 
-**Objetivo
-Enumerar usuários, grupos e outras informações de um host Windows/Linux com SMB habilitado utilizando enum4linux, simulando a fase de reconhecimento inicial de um pentest.​**
+**Objetivo:**
+Enumerar usuários, grupos e outras informações de um host Windows/Linux com SMB habilitado utilizando enum4linux, simulando a fase de reconhecimento inicial de um pentest.
 
-Execução
+**Execução**
 
- Comando principal:
+ **Comando principal:**
 
 enum4linux -a 192.168.56.101 | tee enum4linux_output.txt
 
