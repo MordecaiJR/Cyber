@@ -49,7 +49,7 @@ Passos principais:
 
 **Criação do arquivo de hash**
 
-echo "e7df7cd2ca07f4f1ab415d457a6e1c13" > senhateste1
+echo -n "e7df7cd2ca07f4f1ab415d457a6e1c13" > senhateste1
 
 **Verificação de formatos disponíveis**
 
